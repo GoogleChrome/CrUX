@@ -9,3 +9,12 @@ This repository is a place for the web community to share queries, ideas, or iss
 We also encourage CrUX users to use GitHub issues to [ask questions](https://github.com/GoogleChrome/CrUX/issues/new?labels=question), [suggest new features](https://github.com/GoogleChrome/CrUX/issues/new?labels=enhancement), or [file bugs](https://github.com/GoogleChrome/CrUX/issues/new?labels=bug). This process complements the [Google Group](https://groups.google.com/a/chromium.org/forum/#!forum/chrome-ux-report).
 
 _This repository is not an officially supported Google product._
+
+## Third-party tools
+
+The following third-party tools use CrUX data. They are not endorsed by Google:
+
+- [Calibre](https://calibreapp.com/tools/core-web-vitals-test)
+- [RUMvision](https://www.rumvision.com/tools/core-web-vitals-history/)
+- [Tame the Bots](https://tamethebots.com/tools/cwv-history)
+- [Treo](https://treo.sh/sitespeed)
